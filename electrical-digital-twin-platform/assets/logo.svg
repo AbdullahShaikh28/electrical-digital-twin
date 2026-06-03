@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="160" viewBox="0 0 520 160" role="img" aria-label="VoltMind Digital Twin">
+  <rect width="520" height="160" rx="18" fill="#071017"/>
+  <path d="M70 30h54l-28 42h38L78 132l13-44H54z" fill="#3dd6d0"/>
+  <circle cx="94" cy="80" r="58" fill="none" stroke="#243847" stroke-width="10"/>
+  <path d="M176 54l27 68 27-68h17l-37 88h-15l-37-88zm80 0h16v88h-16zm38 0h16v74h43v14h-59zm63 0h72v14h-28v74h-16V68h-28z" fill="#e7eef6"/>
+  <text x="176" y="42" fill="#95a6b8" font-family="Arial, sans-serif" font-size="18">VoltMind</text>
+  <text x="176" y="147" fill="#5ee089" font-family="Arial, sans-serif" font-size="18">Electrical Digital Twin Platform</text>
+</svg>
